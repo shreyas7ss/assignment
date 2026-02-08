@@ -1,0 +1,270 @@
+{
+    "metadata": {
+        "template": "C_01.00",
+        "section": "Common Equity Tier 1",
+        "created": "2024-02-09",
+        "currency": "GBP"
+    },
+    "scenarios": [
+        {
+            "scenario_id": "S001",
+            "complexity": "simple",
+            "title": "Basic CET1 Calculation - No Deductions",
+            "description": "A simple scenario with only positive CET1 components and no regulatory deductions. The bank has ordinary share capital, share premium, and retained earnings.",
+            "user_question": "Calculate our Common Equity Tier 1 capital given our share capital, premium, and retained earnings.",
+            "inputs": {
+                "ordinary_share_capital": 500000000,
+                "share_premium": 100000000,
+                "retained_earnings": 250000000,
+                "other_reserves": 50000000,
+                "accumulated_oci": 0,
+                "funds_general_banking_risk": 0,
+                "goodwill": 0,
+                "other_intangibles": 0,
+                "deferred_tax_assets": 0
+            },
+            "expected_output": {
+                "r0010_c0010": 600000000,
+                "r0020_c0010": 500000000,
+                "r0030_c0010": 100000000,
+                "r0130_c0010": 250000000,
+                "r0180_c0010": 0,
+                "r0200_c0010": 50000000,
+                "r0220_c0010": 0,
+                "r0300_c0010": 900000000,
+                "r0350_c0010": 0,
+                "r0360_c0010": 0,
+                "r0370_c0010": 0,
+                "r0500_c0010": 900000000
+            },
+            "expected_audit_points": [
+                "Capital instruments per CRR Article 26(1)(a)",
+                "Retained earnings per CRR Article 26(1)(c)",
+                "No deductions required"
+            ]
+        },
+        {
+            "scenario_id": "S002",
+            "complexity": "simple",
+            "title": "CET1 with Share Premium Focus",
+            "description": "A scenario highlighting the separate reporting of paid-up capital and share premium as CET1 components.",
+            "user_question": "We issued shares at a premium. What are our CET1 capital components?",
+            "inputs": {
+                "ordinary_share_capital": 300000000,
+                "share_premium": 150000000,
+                "retained_earnings": 200000000,
+                "other_reserves": 0,
+                "accumulated_oci": 25000000,
+                "funds_general_banking_risk": 0,
+                "goodwill": 0,
+                "other_intangibles": 0,
+                "deferred_tax_assets": 0
+            },
+            "expected_output": {
+                "r0010_c0010": 450000000,
+                "r0020_c0010": 300000000,
+                "r0030_c0010": 150000000,
+                "r0130_c0010": 200000000,
+                "r0180_c0010": 25000000,
+                "r0200_c0010": 0,
+                "r0220_c0010": 0,
+                "r0300_c0010": 675000000,
+                "r0350_c0010": 0,
+                "r0360_c0010": 0,
+                "r0370_c0010": 0,
+                "r0500_c0010": 675000000
+            },
+            "expected_audit_points": [
+                "Share premium per CRR Article 26(1)(b)",
+                "Accumulated OCI per CRR Article 26(1)(d)"
+            ]
+        },
+        {
+            "scenario_id": "S003",
+            "complexity": "medium",
+            "title": "CET1 with Goodwill Deduction",
+            "description": "A scenario where the bank has acquired another entity and must deduct goodwill from CET1 capital per CRR Article 36(1)(b).",
+            "user_question": "What is our CET1 capital after accounting for £30 million of goodwill from our recent acquisition?",
+            "inputs": {
+                "ordinary_share_capital": 500000000,
+                "share_premium": 100000000,
+                "retained_earnings": 250000000,
+                "other_reserves": 50000000,
+                "accumulated_oci": 0,
+                "funds_general_banking_risk": 0,
+                "goodwill": 30000000,
+                "other_intangibles": 0,
+                "deferred_tax_assets": 0
+            },
+            "expected_output": {
+                "r0010_c0010": 600000000,
+                "r0020_c0010": 500000000,
+                "r0030_c0010": 100000000,
+                "r0130_c0010": 250000000,
+                "r0180_c0010": 0,
+                "r0200_c0010": 50000000,
+                "r0220_c0010": 0,
+                "r0300_c0010": 900000000,
+                "r0350_c0010": -30000000,
+                "r0360_c0010": 0,
+                "r0370_c0010": 0,
+                "r0500_c0010": 870000000
+            },
+            "expected_audit_points": [
+                "Goodwill deduction required per CRR Article 36(1)(b)",
+                "Goodwill must be fully deducted from CET1 per Article 37",
+                "Deductions reported as negative values"
+            ]
+        },
+        {
+            "scenario_id": "S004",
+            "complexity": "medium",
+            "title": "CET1 with Intangible Assets",
+            "description": "A scenario where the bank has other intangible assets (excluding software) that must be deducted from CET1.",
+            "user_question": "Calculate our CET1 capital. We have £15 million in customer relationships and £5 million in brand value as intangible assets.",
+            "inputs": {
+                "ordinary_share_capital": 400000000,
+                "share_premium": 80000000,
+                "retained_earnings": 180000000,
+                "other_reserves": 40000000,
+                "accumulated_oci": 20000000,
+                "funds_general_banking_risk": 10000000,
+                "goodwill": 0,
+                "other_intangibles": 20000000,
+                "deferred_tax_assets": 0
+            },
+            "expected_output": {
+                "r0010_c0010": 480000000,
+                "r0020_c0010": 400000000,
+                "r0030_c0010": 80000000,
+                "r0130_c0010": 180000000,
+                "r0180_c0010": 20000000,
+                "r0200_c0010": 40000000,
+                "r0220_c0010": 10000000,
+                "r0300_c0010": 730000000,
+                "r0350_c0010": 0,
+                "r0360_c0010": -20000000,
+                "r0370_c0010": 0,
+                "r0500_c0010": 710000000
+            },
+            "expected_audit_points": [
+                "Intangible assets deduction per CRR Article 36(1)(b)",
+                "Customer relationships and brand value are intangible assets",
+                "Funds for general banking risk per CRR Article 26(1)(f)"
+            ]
+        },
+        {
+            "scenario_id": "S005",
+            "complexity": "medium",
+            "title": "CET1 with Deferred Tax Assets",
+            "description": "A scenario where the bank has deferred tax assets that rely on future profitability and must be deducted.",
+            "user_question": "We have £25 million in deferred tax assets from tax loss carryforwards. How does this affect our CET1?",
+            "inputs": {
+                "ordinary_share_capital": 450000000,
+                "share_premium": 90000000,
+                "retained_earnings": 220000000,
+                "other_reserves": 30000000,
+                "accumulated_oci": 15000000,
+                "funds_general_banking_risk": 0,
+                "goodwill": 0,
+                "other_intangibles": 0,
+                "deferred_tax_assets": 25000000
+            },
+            "expected_output": {
+                "r0010_c0010": 540000000,
+                "r0020_c0010": 450000000,
+                "r0030_c0010": 90000000,
+                "r0130_c0010": 220000000,
+                "r0180_c0010": 15000000,
+                "r0200_c0010": 30000000,
+                "r0220_c0010": 0,
+                "r0300_c0010": 805000000,
+                "r0350_c0010": 0,
+                "r0360_c0010": 0,
+                "r0370_c0010": -25000000,
+                "r0500_c0010": 780000000
+            },
+            "expected_audit_points": [
+                "DTA relying on future profitability per CRR Article 36(1)(c)",
+                "Tax loss carryforwards create DTA dependent on future profits",
+                "DTA deduction per CRR Article 38"
+            ]
+        },
+        {
+            "scenario_id": "S006",
+            "complexity": "complex",
+            "title": "CET1 with Multiple Deductions",
+            "description": "A complex scenario with multiple regulatory deductions including goodwill, intangibles, and deferred tax assets.",
+            "user_question": "Calculate our full CET1 position including all deductions for goodwill, intangibles, and deferred tax assets.",
+            "inputs": {
+                "ordinary_share_capital": 600000000,
+                "share_premium": 120000000,
+                "retained_earnings": 300000000,
+                "other_reserves": 80000000,
+                "accumulated_oci": 40000000,
+                "funds_general_banking_risk": 20000000,
+                "goodwill": 45000000,
+                "other_intangibles": 15000000,
+                "deferred_tax_assets": 30000000
+            },
+            "expected_output": {
+                "r0010_c0010": 720000000,
+                "r0020_c0010": 600000000,
+                "r0030_c0010": 120000000,
+                "r0130_c0010": 300000000,
+                "r0180_c0010": 40000000,
+                "r0200_c0010": 80000000,
+                "r0220_c0010": 20000000,
+                "r0300_c0010": 1160000000,
+                "r0350_c0010": -45000000,
+                "r0360_c0010": -15000000,
+                "r0370_c0010": -30000000,
+                "r0500_c0010": 1070000000
+            },
+            "expected_audit_points": [
+                "Goodwill fully deducted per CRR Article 36(1)(b)",
+                "Other intangibles deducted per CRR Article 37",
+                "DTA relying on future profitability deducted per CRR Article 38",
+                "Total deductions: £90 million"
+            ]
+        },
+        {
+            "scenario_id": "S007",
+            "complexity": "complex",
+            "title": "Full CET1 with Negative Retained Earnings",
+            "description": "A challenging scenario where the bank has accumulated losses reducing retained earnings to a negative figure.",
+            "user_question": "Our bank has £50 million in accumulated losses. Calculate our CET1 capital position.",
+            "inputs": {
+                "ordinary_share_capital": 800000000,
+                "share_premium": 200000000,
+                "retained_earnings": -50000000,
+                "other_reserves": 100000000,
+                "accumulated_oci": -20000000,
+                "funds_general_banking_risk": 30000000,
+                "goodwill": 60000000,
+                "other_intangibles": 25000000,
+                "deferred_tax_assets": 40000000
+            },
+            "expected_output": {
+                "r0010_c0010": 1000000000,
+                "r0020_c0010": 800000000,
+                "r0030_c0010": 200000000,
+                "r0130_c0010": -50000000,
+                "r0180_c0010": -20000000,
+                "r0200_c0010": 100000000,
+                "r0220_c0010": 30000000,
+                "r0300_c0010": 1060000000,
+                "r0350_c0010": -60000000,
+                "r0360_c0010": -25000000,
+                "r0370_c0010": -40000000,
+                "r0500_c0010": 935000000
+            },
+            "expected_audit_points": [
+                "Accumulated losses reduce retained earnings per CRR Article 26",
+                "Losses for current financial year per CRR Article 36(1)(a)",
+                "Negative accumulated OCI included as per Article 26(1)(d)",
+                "All regulatory deductions applied"
+            ]
+        }
+    ]
+}

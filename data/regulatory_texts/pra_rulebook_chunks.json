@@ -1,0 +1,396 @@
+{
+    "metadata": {
+        "source": "UK CRR (Capital Requirements Regulation) as applied in PRA Rulebook",
+        "version": "2024",
+        "focus": "Common Equity Tier 1 Capital",
+        "created": "2024-02-09"
+    },
+    "chunks": [
+        {
+            "chunk_id": "CRR_26_1",
+            "source": "CRR Article 26(1)",
+            "topic": "CET1 Capital Items",
+            "text": "Common Equity Tier 1 items consist of: (a) capital instruments, provided the conditions laid down in Article 28 or, where applicable, Article 29 are met; (b) share premium accounts related to the instruments referred to in point (a); (c) retained earnings; (d) accumulated other comprehensive income; (e) other reserves; (f) funds for general banking risk. The items referred to in points (c) to (f) shall be recognised as Common Equity Tier 1 only if they are available to the institution for unrestricted and immediate use to cover risks or losses as soon as these occur.",
+            "keywords": [
+                "CET1",
+                "capital instruments",
+                "share premium",
+                "retained earnings",
+                "reserves",
+                "Article 26"
+            ]
+        },
+        {
+            "chunk_id": "CRR_26_2",
+            "source": "CRR Article 26(2)",
+            "topic": "Interim Profits Recognition",
+            "text": "For the purposes of point (c) of paragraph 1, institutions may include interim or year-end profits in Common Equity Tier 1 capital before the institution has taken a formal decision confirming the final profit or loss of the institution for the year only with the prior permission of the competent authority. Permission shall be granted where the following conditions are met: (a) those profits have been verified by persons independent of the institution that are responsible for the auditing of the accounts of that institution; (b) the institution has demonstrated to the satisfaction of the competent authority that any foreseeable charge or dividend has been deducted from the amount of those profits.",
+            "keywords": [
+                "interim profits",
+                "year-end profits",
+                "CET1",
+                "retained earnings",
+                "verification"
+            ]
+        },
+        {
+            "chunk_id": "CRR_28_1",
+            "source": "CRR Article 28(1)",
+            "topic": "Capital Instrument Conditions",
+            "text": "Capital instruments qualify as Common Equity Tier 1 instruments only if all the following conditions are met: (a) the instruments are issued directly by the institution with the prior approval of the owners of the institution, or in accordance with applicable national law; (b) the instruments are paid up and their purchase is not funded directly or indirectly by the institution; (c) the instruments meet all the following conditions as regards their classification: (i) they qualify as capital within the meaning of Article 22 of Directive 86/635/EEC; (ii) they are classified as equity within the meaning of the applicable accounting framework; (iii) they are classified as equity capital for the purposes of determining balance sheet insolvency.",
+            "keywords": [
+                "capital instruments",
+                "CET1",
+                "ordinary shares",
+                "Article 28",
+                "paid up capital"
+            ]
+        },
+        {
+            "chunk_id": "CRR_28_2",
+            "source": "CRR Article 28(1) continued",
+            "topic": "Perpetuity and Loss Absorption",
+            "text": "Capital instruments must meet the following conditions: (d) the instruments are clearly and separately disclosed on the balance sheet in the financial statements of the institution; (e) the instruments are perpetual; (f) the principal amount of the instruments may not be reduced or repaid, except in either of the following cases: (i) the liquidation of the institution; (ii) discretionary repurchases of the instruments or other means of reducing capital that are in accordance with Article 77; (g) the provisions governing the instruments do not indicate expressly or implicitly that the principal amount of the instruments would or might be reduced or repaid other than in the liquidation of the institution.",
+            "keywords": [
+                "perpetual",
+                "loss absorption",
+                "capital reduction",
+                "CET1 instruments"
+            ]
+        },
+        {
+            "chunk_id": "CRR_28_3",
+            "source": "CRR Article 28(1) continued",
+            "topic": "Distribution Flexibility",
+            "text": "Capital instruments must meet the following conditions regarding distributions: (h) the instruments meet the following conditions as regards distributions: (i) there are no preferential distributions, including in relation to other Common Equity Tier 1 instruments, and the terms governing the instruments do not provide preferential rights to payment of distributions; (ii) distributions to holders of the instruments shall be paid only out of distributable items; (iii) the conditions governing the instruments do not include a cap or other restriction on the maximum level of distributions; (iv) the level of distributions is not determined on the basis of the amount for which the instruments were purchased at issuance.",
+            "keywords": [
+                "distributions",
+                "dividends",
+                "CET1",
+                "no preferential treatment"
+            ]
+        },
+        {
+            "chunk_id": "CRR_36_1",
+            "source": "CRR Article 36(1)",
+            "topic": "Deductions from CET1",
+            "text": "Institutions shall deduct the following from Common Equity Tier 1 items: (a) losses for the current financial year; (b) intangible assets; (c) deferred tax assets that rely on future profitability and do not arise from temporary differences net of associated tax liabilities where the conditions laid down in Article 38(3) are met; (d) for institutions calculating risk-weighted exposure amounts using the IRB Approach, negative amounts resulting from the calculation of expected loss amounts laid down in Articles 158 and 159; (e) defined benefit pension fund assets on the balance sheet of the institution.",
+            "keywords": [
+                "deductions",
+                "CET1",
+                "intangible assets",
+                "deferred tax",
+                "goodwill",
+                "Article 36"
+            ]
+        },
+        {
+            "chunk_id": "CRR_36_2",
+            "source": "CRR Article 36(1) continued",
+            "topic": "Own Instruments Deductions",
+            "text": "Institutions shall also deduct from Common Equity Tier 1 items: (f) direct, indirect and synthetic holdings by an institution of own Common Equity Tier 1 instruments, including own Common Equity Tier 1 instruments that an institution is under an actual or contingent obligation to purchase by virtue of an existing contractual obligation; (g) direct, indirect and synthetic holdings of the Common Equity Tier 1 instruments of financial sector entities where those entities have reciprocal cross holdings with the institution that the competent authority considers to have been designed to artificially inflate the own funds of the institution.",
+            "keywords": [
+                "own instruments",
+                "cross holdings",
+                "synthetic holdings",
+                "deductions",
+                "CET1"
+            ]
+        },
+        {
+            "chunk_id": "CRR_37_1",
+            "source": "CRR Article 37",
+            "topic": "Deduction of Intangible Assets",
+            "text": "Institutions shall determine the amount of intangible assets to be deducted in accordance with the following: (a) the amount to be deducted shall be reduced by the amount of associated deferred tax liabilities which would be extinguished if the intangible assets became impaired or were derecognised under the applicable accounting framework; (b) the amount to be deducted shall include goodwill included in the valuation of significant investments of the institution. The deduction of intangible assets includes goodwill, which represents the premium paid in a business combination over the fair value of identifiable net assets acquired.",
+            "keywords": [
+                "intangible assets",
+                "goodwill",
+                "deduction",
+                "Article 37",
+                "business combination"
+            ]
+        },
+        {
+            "chunk_id": "CRR_37_2",
+            "source": "CRR Article 37 - Goodwill",
+            "topic": "Goodwill Treatment",
+            "text": "Goodwill must be fully deducted from Common Equity Tier 1 capital. Goodwill is an intangible asset that arises when an acquirer pays more for a business than the fair value of its identifiable net assets. Because goodwill has uncertain value in a stress scenario and cannot be readily converted to cash to absorb losses, it must be excluded from regulatory capital. This includes goodwill arising from acquisitions of subsidiaries, associates, and joint ventures. The deduction is applied gross of any related deferred tax liabilities.",
+            "keywords": [
+                "goodwill",
+                "deduction",
+                "CET1",
+                "intangible assets",
+                "acquisition premium"
+            ]
+        },
+        {
+            "chunk_id": "CRR_38_1",
+            "source": "CRR Article 38",
+            "topic": "Deferred Tax Assets",
+            "text": "Institutions shall determine the amount of deferred tax assets that rely on future profitability to be deducted. Deferred tax assets that rely on future profitability are those deferred tax assets the future value of which can only be realised if the institution generates taxable profits in the future. Deferred tax assets that arise from temporary differences may be included if certain conditions are met. Temporary differences are differences between the carrying amount of an asset or liability in the balance sheet and its tax base which will give rise to taxable or deductible amounts in future periods.",
+            "keywords": [
+                "deferred tax assets",
+                "DTA",
+                "future profitability",
+                "temporary differences",
+                "deduction"
+            ]
+        },
+        {
+            "chunk_id": "CRR_38_2",
+            "source": "CRR Article 38 continued",
+            "topic": "DTA Treatment Conditions",
+            "text": "Deferred tax assets that arise from temporary differences may be recognised in CET1 capital to the extent that they do not exceed the associated deferred tax liabilities. The amount of deferred tax assets that rely on future profitability and do not arise from temporary differences shall be deducted net of associated deferred tax liabilities where the following conditions are met: (a) they are replaced automatically and mandatorily by a tax credit; (b) specific conditions apply regarding their replacement.",
+            "keywords": [
+                "DTA",
+                "deferred tax liabilities",
+                "temporary differences",
+                "netting"
+            ]
+        },
+        {
+            "chunk_id": "CRR_50_1",
+            "source": "CRR Article 50",
+            "topic": "Common Equity Tier 1 Capital Definition",
+            "text": "The Common Equity Tier 1 capital of an institution consists of Common Equity Tier 1 items after the application of the adjustments referred to in Articles 32 to 35, the deductions pursuant to Article 36 and the exemptions and alternatives laid down in Articles 48, 49 and 79. Common Equity Tier 1 capital is the highest quality of capital that is fully available to absorb losses as they occur and in an ongoing concern basis.",
+            "keywords": [
+                "CET1 capital",
+                "total",
+                "Article 50",
+                "adjustments",
+                "deductions"
+            ]
+        },
+        {
+            "chunk_id": "CRR_26_RETAINED",
+            "source": "CRR Article 26 - Retained Earnings",
+            "topic": "Retained Earnings Recognition",
+            "text": "Retained earnings include profits and losses brought forward as a result of the final application of profit or loss for the year. To qualify as CET1 capital, retained earnings must be available to the institution for unrestricted and immediate use to cover risks or losses as soon as they occur. Retained earnings represent the cumulative net income of the institution that has not been distributed to shareholders as dividends. This includes profits from previous years as well as current year profits that have been verified and approved.",
+            "keywords": [
+                "retained earnings",
+                "profits",
+                "CET1",
+                "unrestricted",
+                "available"
+            ]
+        },
+        {
+            "chunk_id": "CRR_26_RESERVES",
+            "source": "CRR Article 26 - Other Reserves",
+            "topic": "Other Reserves Recognition",
+            "text": "Other reserves that qualify as CET1 capital must be available to the institution for unrestricted and immediate use to cover risks or losses as soon as these occur. This includes: general reserves, statutory reserves, and other disclosed reserves created from retained earnings. Reserves that are earmarked for specific purposes or that have restrictions on their use may not qualify as CET1 capital. The key criterion is that reserves must be fully loss-absorbing without any preferential treatment.",
+            "keywords": [
+                "other reserves",
+                "general reserves",
+                "CET1",
+                "loss absorbing"
+            ]
+        },
+        {
+            "chunk_id": "CRR_26_SHARE_PREMIUM",
+            "source": "CRR Article 26 - Share Premium",
+            "topic": "Share Premium Recognition",
+            "text": "Share premium accounts related to Common Equity Tier 1 capital instruments qualify as CET1 items. Share premium represents the excess amount received by the institution over the par value of shares issued. When an institution issues ordinary shares at a price above their nominal value, the difference is credited to the share premium account. This share premium account must relate to instruments that themselves qualify as CET1 instruments under Article 28.",
+            "keywords": [
+                "share premium",
+                "CET1",
+                "issuance",
+                "par value",
+                "excess"
+            ]
+        },
+        {
+            "chunk_id": "EBA_CA1_STRUCTURE",
+            "source": "EBA COREP CA1 Instructions",
+            "topic": "CA1 Template Structure",
+            "text": "The CA1 template (C 01.00) reports the calculation of own funds. The template is divided into sections covering: CET1 capital (rows 010-500), AT1 capital (rows 530-700), T2 capital (rows 750-900), and total own funds. For CET1, institutions report capital instruments eligible as CET1, retained earnings, accumulated other comprehensive income, other reserves, prudential filters, and regulatory adjustments (deductions). Each row has specific instructions regarding what amounts should be reported.",
+            "keywords": [
+                "CA1",
+                "COREP",
+                "template",
+                "own funds",
+                "structure"
+            ]
+        },
+        {
+            "chunk_id": "EBA_CA1_R010",
+            "source": "EBA COREP CA1 Instructions Row 010",
+            "topic": "Row 010 - Capital Instruments",
+            "text": "Row 010 reports the total amount of capital instruments that qualify as CET1 capital under CRR Article 26(1)(a). This includes the sum of paid-up capital instruments (row 020) and related share premium (row 030). Capital instruments must meet all conditions specified in Article 28 or Article 29 (for mutuals and similar institutions). The amount reported should be the carrying value in accordance with the applicable accounting framework.",
+            "keywords": [
+                "row 010",
+                "capital instruments",
+                "CET1",
+                "Article 26",
+                "CA1"
+            ]
+        },
+        {
+            "chunk_id": "EBA_CA1_R130",
+            "source": "EBA COREP CA1 Instructions Row 130",
+            "topic": "Row 130 - Retained Earnings",
+            "text": "Row 130 reports retained earnings as defined in CRR Article 26(1)(c). This includes: previous years retained earnings brought forward, current year interim profits (if approved by competent authority and verified by auditors), and current year final profits if formally decided. Any losses for the current financial year should reduce this amount. The amount should reflect profits available for unrestricted use to absorb losses.",
+            "keywords": [
+                "row 130",
+                "retained earnings",
+                "CET1",
+                "profits",
+                "CA1"
+            ]
+        },
+        {
+            "chunk_id": "EBA_CA1_R350",
+            "source": "EBA COREP CA1 Instructions Row 350",
+            "topic": "Row 350 - Goodwill Deduction",
+            "text": "Row 350 reports the deduction for goodwill as required by CRR Article 36(1)(b). The amount should be reported as a negative value. Goodwill includes: goodwill from consolidated subsidiaries, goodwill included in investments in associates and joint ventures, and any other goodwill on the balance sheet. The amount to be deducted may be reduced by associated deferred tax liabilities that would be extinguished if the goodwill became impaired.",
+            "keywords": [
+                "row 350",
+                "goodwill",
+                "deduction",
+                "CET1",
+                "negative",
+                "CA1"
+            ]
+        },
+        {
+            "chunk_id": "EBA_CA1_R500",
+            "source": "EBA COREP CA1 Instructions Row 500",
+            "topic": "Row 500 - CET1 Total",
+            "text": "Row 500 reports the total Common Equity Tier 1 capital. This is calculated as CET1 capital before regulatory adjustments (row 300) plus all regulatory adjustments (deductions and additions). The total CET1 capital represents the highest quality capital available to the institution to absorb losses on a going concern and gone concern basis. This amount is used in the calculation of CET1 ratio (CET1 capital / Total Risk Exposure Amount).",
+            "keywords": [
+                "row 500",
+                "CET1 total",
+                "capital",
+                "ratio",
+                "CA1"
+            ]
+        },
+        {
+            "chunk_id": "CRR_92_1",
+            "source": "CRR Article 92",
+            "topic": "Own Funds Requirements",
+            "text": "Institutions shall at all times satisfy the following own funds requirements: (a) a Common Equity Tier 1 capital ratio of 4.5%; (b) a Tier 1 capital ratio of 6%; (c) a total capital ratio of 8%. The CET1 capital ratio is the CET1 capital of the institution expressed as a percentage of the total risk exposure amount. The requirement ensures banks maintain sufficient high-quality capital to absorb losses.",
+            "keywords": [
+                "capital ratio",
+                "4.5%",
+                "CET1 ratio",
+                "requirements",
+                "Article 92"
+            ]
+        },
+        {
+            "chunk_id": "PRA_BUFFER_1",
+            "source": "PRA Capital Buffers Guidance",
+            "topic": "Capital Buffer Requirements",
+            "text": "In addition to the minimum CET1 requirement of 4.5%, institutions must maintain capital buffers: the capital conservation buffer (2.5% CET1), countercyclical capital buffer (varies by jurisdiction, typically 0-2.5%), and for systemically important institutions, additional buffers. These buffers must be met with CET1 capital. Failure to maintain buffers restricts distributions including dividends and bonus payments.",
+            "keywords": [
+                "capital buffers",
+                "conservation buffer",
+                "countercyclical",
+                "CET1"
+            ]
+        },
+        {
+            "chunk_id": "CRR_PENSION_1",
+            "source": "CRR Article 36(1)(e)",
+            "topic": "Pension Fund Assets Deduction",
+            "text": "Defined benefit pension fund assets on the balance sheet of the institution must be deducted from CET1 capital. A defined benefit pension fund asset arises when the fair value of plan assets exceeds the present value of the defined benefit obligation. Such assets may not be readily accessible to the institution in a stress scenario and therefore must be deducted. However, the deduction may be reduced by the amount of any minimum funding requirement that the institution can satisfy with fund assets.",
+            "keywords": [
+                "pension fund",
+                "defined benefit",
+                "deduction",
+                "CET1",
+                "Article 36"
+            ]
+        },
+        {
+            "chunk_id": "CRR_IRB_SHORTFALL",
+            "source": "CRR Article 36(1)(d)",
+            "topic": "IRB Shortfall Deduction",
+            "text": "For institutions calculating risk-weighted exposure amounts using the Internal Ratings Based (IRB) Approach, negative amounts resulting from expected loss calculations must be deducted from CET1. This IRB shortfall arises when expected loss amounts calculated under Articles 158 and 159 exceed total credit risk adjustments, additional value adjustments and other own funds reductions related to exposures. The shortfall represents insufficient provisions for expected credit losses.",
+            "keywords": [
+                "IRB shortfall",
+                "expected loss",
+                "deduction",
+                "CET1",
+                "provisions"
+            ]
+        },
+        {
+            "chunk_id": "EBA_VALIDATION_1",
+            "source": "EBA COREP Validation Rules",
+            "topic": "CA1 Validation Rules",
+            "text": "Key validation rules for CA1 template include: (1) Row 010 must equal Row 020 plus Row 030 (capital instruments validation); (2) Row 300 must equal the sum of capital components; (3) Row 500 must equal Row 300 plus all regulatory adjustments; (4) All deduction items (rows 350-490) must be negative or zero; (5) Capital instruments cannot be negative. These validations ensure data quality and mathematical consistency in reported figures.",
+            "keywords": [
+                "validation",
+                "CA1",
+                "COREP",
+                "data quality",
+                "consistency"
+            ]
+        },
+        {
+            "chunk_id": "CRR_TRANSITIONAL_1",
+            "source": "CRR Transitional Provisions",
+            "topic": "Grandfathering Provisions",
+            "text": "Certain capital instruments that were classified as own funds under previous regulations may be subject to transitional arrangements. Instruments issued before specific dates may continue to be recognized as CET1, AT1 or T2 under grandfathering provisions, even if they do not fully meet current CRR requirements. These provisions phase out over time, with decreasing percentages of such instruments recognized each year.",
+            "keywords": [
+                "transitional",
+                "grandfathering",
+                "legacy instruments",
+                "phase out"
+            ]
+        },
+        {
+            "chunk_id": "CRR_SOFTWARE_1",
+            "source": "CRR Article 36(1)(b) - Software Exception",
+            "topic": "Software Assets Treatment",
+            "text": "Following amendments to the CRR, prudently valued software assets are excluded from the deduction of intangible assets. This means that certain software investments, when prudently valued, need not be fully deducted from CET1 capital. However, conditions apply and the treatment is subject to specific prudential valuation requirements. Software must be valued prudently, taking into account uncertainties about its realizable value.",
+            "keywords": [
+                "software",
+                "intangible assets",
+                "exception",
+                "prudent valuation",
+                "CET1"
+            ]
+        },
+        {
+            "chunk_id": "CRR_MINORITY_1",
+            "source": "CRR Articles 81-88",
+            "topic": "Minority Interests",
+            "text": "Minority interests represent the proportion of CET1 capital of a subsidiary that is not owned by the parent institution. Under CRR, minority interests may be included in consolidated CET1 capital subject to conditions. The amount includable depends on whether there is excess capital in the subsidiary and the relevant percentage of minority ownership. Detailed calculations determine the recognition limits for minority interests.",
+            "keywords": [
+                "minority interests",
+                "subsidiaries",
+                "consolidation",
+                "CET1"
+            ]
+        },
+        {
+            "chunk_id": "EBA_REPORTING_FREQ",
+            "source": "EBA ITS on Reporting",
+            "topic": "Reporting Frequency",
+            "text": "The CA1 template on own funds must be reported quarterly by all institutions subject to CRR. The reference date is the last day of each calendar quarter. Data must be submitted within specified remittance periods after the reference date. The reporting format is XBRL and submissions must pass all applicable validation rules before acceptance. Regular reporting ensures supervisors have timely information on institutions' capital positions.",
+            "keywords": [
+                "quarterly reporting",
+                "CA1",
+                "remittance",
+                "XBRL",
+                "frequency"
+            ]
+        },
+        {
+            "chunk_id": "CRR_CURRENCY_1",
+            "source": "CRR Reporting Requirements",
+            "topic": "Currency and Rounding",
+            "text": "All amounts in CA1 template should be reported in the functional currency of the institution, typically GBP for UK institutions. Amounts should be reported in thousands or millions as specified in the reporting requirements. Foreign currency items should be translated using the exchange rate applicable at the reporting reference date. Consistent treatment of currency translation is essential for accurate regulatory capital calculations.",
+            "keywords": [
+                "currency",
+                "GBP",
+                "rounding",
+                "translation",
+                "CA1"
+            ]
+        }
+    ]
+}

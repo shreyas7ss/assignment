@@ -1,0 +1,229 @@
+{
+    "template_code": "C_01.00",
+    "template_name": "Own Funds",
+    "section": "Common Equity Tier 1",
+    "reference_date_format": "YYYY-MM-DD",
+    "currency": "GBP",
+    "fields": [
+        {
+            "field_code": "r0010_c0010",
+            "field_name": "Capital instruments eligible as CET1 Capital",
+            "row_number": 10,
+            "description": "Total capital instruments that qualify as CET1 under CRR Article 26 and meet conditions of Article 28",
+            "data_type": "monetary",
+            "validation": {
+                "required": true,
+                "min_value": 0,
+                "currency": "GBP"
+            },
+            "crr_reference": "Article 26(1)(a), Article 28"
+        },
+        {
+            "field_code": "r0020_c0010",
+            "field_name": "Paid up capital instruments (excluding share premium)",
+            "row_number": 20,
+            "description": "Issued and fully paid ordinary shares and other capital instruments",
+            "data_type": "monetary",
+            "validation": {
+                "required": false,
+                "min_value": 0
+            },
+            "crr_reference": "Article 26(1)(a)"
+        },
+        {
+            "field_code": "r0030_c0010",
+            "field_name": "Share premium",
+            "row_number": 30,
+            "description": "Share premium accounts related to CET1 capital instruments",
+            "data_type": "monetary",
+            "validation": {
+                "required": false,
+                "min_value": 0
+            },
+            "crr_reference": "Article 26(1)(b)"
+        },
+        {
+            "field_code": "r0130_c0010",
+            "field_name": "Retained earnings",
+            "row_number": 130,
+            "description": "Retained earnings including current year profits (after verification)",
+            "data_type": "monetary",
+            "validation": {
+                "required": true,
+                "allow_negative": true
+            },
+            "crr_reference": "Article 26(1)(c)"
+        },
+        {
+            "field_code": "r0180_c0010",
+            "field_name": "Accumulated other comprehensive income",
+            "row_number": 180,
+            "description": "Accumulated other comprehensive income and other reserves",
+            "data_type": "monetary",
+            "validation": {
+                "required": false,
+                "allow_negative": true
+            },
+            "crr_reference": "Article 26(1)(d)"
+        },
+        {
+            "field_code": "r0200_c0010",
+            "field_name": "Other reserves",
+            "row_number": 200,
+            "description": "Other reserves available for unrestricted and immediate use",
+            "data_type": "monetary",
+            "validation": {
+                "required": false,
+                "allow_negative": true
+            },
+            "crr_reference": "Article 26(1)(e)"
+        },
+        {
+            "field_code": "r0220_c0010",
+            "field_name": "Funds for general banking risk",
+            "row_number": 220,
+            "description": "Funds for general banking risk as defined in accounting directives",
+            "data_type": "monetary",
+            "validation": {
+                "required": false,
+                "min_value": 0
+            },
+            "crr_reference": "Article 26(1)(f)"
+        },
+        {
+            "field_code": "r0300_c0010",
+            "field_name": "CET1 capital before regulatory adjustments",
+            "row_number": 300,
+            "description": "Sum of all CET1 capital items before deductions",
+            "data_type": "monetary",
+            "validation": {
+                "required": true
+            },
+            "calculation": "r0010_c0010 + r0130_c0010 + r0180_c0010 + r0200_c0010 + r0220_c0010",
+            "crr_reference": "Article 26"
+        },
+        {
+            "field_code": "r0350_c0010",
+            "field_name": "Goodwill",
+            "row_number": 350,
+            "description": "Goodwill deducted from CET1 (reported as negative)",
+            "data_type": "monetary",
+            "validation": {
+                "required": false,
+                "max_value": 0,
+                "sign": "negative_or_zero"
+            },
+            "crr_reference": "Article 36(1)(b), Article 37"
+        },
+        {
+            "field_code": "r0360_c0010",
+            "field_name": "Other intangible assets",
+            "row_number": 360,
+            "description": "Other intangible assets (excluding prudently valued software) deducted from CET1",
+            "data_type": "monetary",
+            "validation": {
+                "required": false,
+                "max_value": 0,
+                "sign": "negative_or_zero"
+            },
+            "crr_reference": "Article 36(1)(b), Article 37"
+        },
+        {
+            "field_code": "r0370_c0010",
+            "field_name": "Deferred tax assets dependent on future profitability",
+            "row_number": 370,
+            "description": "DTA that rely on future profitability and do not arise from temporary differences",
+            "data_type": "monetary",
+            "validation": {
+                "required": false,
+                "max_value": 0,
+                "sign": "negative_or_zero"
+            },
+            "crr_reference": "Article 36(1)(c), Article 38"
+        },
+        {
+            "field_code": "r0380_c0010",
+            "field_name": "IRB shortfall of credit risk adjustments",
+            "row_number": 380,
+            "description": "Negative amounts from IRB expected loss calculations",
+            "data_type": "monetary",
+            "validation": {
+                "required": false,
+                "max_value": 0,
+                "sign": "negative_or_zero"
+            },
+            "crr_reference": "Article 36(1)(d)"
+        },
+        {
+            "field_code": "r0390_c0010",
+            "field_name": "Defined benefit pension fund assets",
+            "row_number": 390,
+            "description": "Net defined benefit pension fund assets on balance sheet",
+            "data_type": "monetary",
+            "validation": {
+                "required": false,
+                "max_value": 0,
+                "sign": "negative_or_zero"
+            },
+            "crr_reference": "Article 36(1)(e)"
+        },
+        {
+            "field_code": "r0400_c0010",
+            "field_name": "Direct holdings of own CET1 instruments",
+            "row_number": 400,
+            "description": "Own CET1 instruments held directly by the institution",
+            "data_type": "monetary",
+            "validation": {
+                "required": false,
+                "max_value": 0,
+                "sign": "negative_or_zero"
+            },
+            "crr_reference": "Article 36(1)(f)"
+        },
+        {
+            "field_code": "r0500_c0010",
+            "field_name": "Common Equity Tier 1 (CET1) capital",
+            "row_number": 500,
+            "description": "Total CET1 capital after all regulatory adjustments",
+            "data_type": "monetary",
+            "validation": {
+                "required": true
+            },
+            "calculation": "r0300_c0010 + r0350_c0010 + r0360_c0010 + r0370_c0010 + r0380_c0010 + r0390_c0010 + r0400_c0010",
+            "crr_reference": "Article 50"
+        }
+    ],
+    "validation_rules": [
+        {
+            "rule_id": "CET1_TOTAL_CHECK",
+            "description": "CET1 total must equal sum of components minus deductions",
+            "formula": "r0500_c0010 == r0300_c0010 + r0350_c0010 + r0360_c0010 + r0370_c0010 + r0380_c0010 + r0390_c0010 + r0400_c0010",
+            "severity": "error"
+        },
+        {
+            "rule_id": "DEDUCTION_SIGN_CHECK",
+            "description": "All deduction fields must be negative or zero",
+            "fields": [
+                "r0350_c0010",
+                "r0360_c0010",
+                "r0370_c0010",
+                "r0380_c0010",
+                "r0390_c0010",
+                "r0400_c0010"
+            ],
+            "condition": "value <= 0",
+            "severity": "error"
+        },
+        {
+            "rule_id": "CAPITAL_POSITIVE_CHECK",
+            "description": "Capital instruments must be positive",
+            "fields": [
+                "r0010_c0010",
+                "r0020_c0010",
+                "r0030_c0010"
+            ],
+            "condition": "value >= 0",
+            "severity": "error"
+        }
+    ]
+}
